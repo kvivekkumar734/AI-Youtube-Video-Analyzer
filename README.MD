@@ -1,6 +1,17 @@
-# 🎥 AI YouTube Video Analyzer
+# 🎥 AI YouTube Video Analyzer(https://kvivekkumar734-ai-youtube-video-analyzer-ui-o8qiuk.streamlit.app/)
 
-An AI-powered YouTube video analysis tool built with **Streamlit** and **OpenAI GPT-4o**. Just paste a YouTube video link and get a detailed analysis with timestamps, content summary, and key highlights.
+An **Agentic AI** powered YouTube video analysis tool built with **Streamlit**, **Agno Framework**, and **OpenAI GPT-4.2**. Just paste a YouTube video link and let the AI Agent autonomously analyze the video — generating timestamps, summaries, and key insights.
+
+---
+
+## 🤖 What is Agentic AI?
+
+Unlike traditional AI that just responds to prompts, this app uses an **AI Agent** that:
+- 🧠 **Thinks and plans** on its own
+- 🔧 **Uses tools** (YouTube Tools) to fetch real video data
+- 📋 **Takes actions** autonomously to deliver structured analysis
+- 🔄 **Multi-step reasoning** to produce comprehensive reports
+
 
 ---
 
@@ -18,7 +29,7 @@ An AI-powered YouTube video analysis tool built with **Streamlit** and **OpenAI 
 
 - [Streamlit](https://streamlit.io/) — UI
 - [Agno](https://github.com/agno-agi/agno) — AI Agent framework
-- [OpenAI GPT-4o](https://platform.openai.com/) — Language model
+- [OpenAI GPT-5o](https://platform.openai.com/) — Language model
 - [YouTube Tools](https://github.com/agno-agi/agno) — Video data extraction
 
 ---
